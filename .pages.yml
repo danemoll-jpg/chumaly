@@ -62,6 +62,7 @@ content:
     fields:
       - name: puppies
         label: Puppies
+        description: "Delete a puppy with its trash can. Add a puppy with the button at the bottom. Drag the ⋮⋮ handle to change the order. Press Save when done."
         type: object
         list: true
         fields:
@@ -69,6 +70,10 @@ content:
           - { name: badge, label: Badge (optional, e.g. Potty Tray Trained), type: string }
           - { name: description, label: Description, type: text }
           - { name: photos, label: Photos (first one is shown first), type: image, list: true }
+          - { name: mom_name, label: "Mom's name", type: string }
+          - { name: mom_photo, label: "Mom's photo (look in the parents folder)", type: image }
+          - { name: dad_name, label: "Dad's name", type: string }
+          - { name: dad_photo, label: "Dad's photo (look in the parents folder)", type: image }
 
   - name: puppies-yorkie
     label: 🐶 Yorkie Puppies
@@ -78,10 +83,49 @@ content:
     fields:
       - name: puppies
         label: Puppies
+        description: "Delete a puppy with its trash can. Add a puppy with the button at the bottom. Drag the ⋮⋮ handle to change the order. Press Save when done."
         type: object
         list: true
         fields:
           - { name: name, label: Puppy's name, type: string, required: true }
           - { name: badge, label: Badge (optional, e.g. Potty Tray Trained), type: string }
+          - { name: description, label: Description, type: text }
+          - { name: photos, label: Photos (first one is shown first), type: image, list: true }
+          - { name: mom_name, label: "Mom's name", type: string }
+          - { name: mom_photo, label: "Mom's photo (look in the parents folder)", type: image }
+          - { name: dad_name, label: "Dad's name", type: string }
+          - { name: dad_photo, label: "Dad's photo (look in the parents folder)", type: image }
+
+  - name: adults-maltese
+    label: 🐾 Maltese Adults
+    type: file
+    path: site/data/adults-maltese.json
+    format: json
+    fields:
+      - name: dogs
+        label: Adult dogs for sale
+        description: "Add a dog with the button at the bottom. Delete one with its trash can. Drag the ⋮⋮ handle to change the order. Press Save when done."
+        type: object
+        list: true
+        fields:
+          - { name: name, label: "Dog's name", type: string, required: true }
+          - { name: badge, label: "Badge (optional, e.g. Retired Breeder)", type: string }
+          - { name: description, label: Description, type: text }
+          - { name: photos, label: Photos (first one is shown first), type: image, list: true }
+
+  - name: adults-yorkie
+    label: 🐾 Yorkie Adults
+    type: file
+    path: site/data/adults-yorkie.json
+    format: json
+    fields:
+      - name: dogs
+        label: Adult dogs for sale
+        description: "Add a dog with the button at the bottom. Delete one with its trash can. Drag the ⋮⋮ handle to change the order. Press Save when done."
+        type: object
+        list: true
+        fields:
+          - { name: name, label: "Dog's name", type: string, required: true }
+          - { name: badge, label: "Badge (optional, e.g. Retired Breeder)", type: string }
           - { name: description, label: Description, type: text }
           - { name: photos, label: Photos (first one is shown first), type: image, list: true }

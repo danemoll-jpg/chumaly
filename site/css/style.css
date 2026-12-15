@@ -107,6 +107,11 @@ p { margin: 0 0 1em; }
     font-family: var(--sans); font-weight: 700; font-size: .95rem; text-decoration: none;
   }
   .top-links a:hover, .top-links a[aria-current="page"] { background: var(--rose); color: var(--white); }
+  .top-links a { white-space: nowrap; }
+}
+@media (min-width: 960px) and (max-width: 1239px) {
+  .top-links { gap: 4px; margin-right: 8px; }
+  .top-links a { padding: 7px 9px; font-size: .8rem; }
 }
 
 /* ---------- Photo menu (hamburger drawer) ---------- */
@@ -227,6 +232,16 @@ main { display: block; }
   font-family: var(--sans); font-size: .82rem; font-weight: 700;
 }
 .card .badge-wrap { text-align: center; }
+
+/* "Meet the Parents" row on a puppy card */
+.parents { border-top: 2px dotted var(--petal-2); margin-top: 6px; padding-top: 10px; }
+.parents h4 { font-family: var(--serif); font-size: 1.1rem; text-align: center; margin: 0 0 8px; color: var(--plum); font-style: italic; font-weight: 400; }
+.parents-row { display: flex; justify-content: center; gap: 18px; }
+.parents figure { margin: 0; width: 34%; max-width: 120px; text-align: center; }
+.parents a { display: block; border-radius: 50%; overflow: hidden; box-shadow: var(--shadow); background: var(--petal); }
+.parents img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+.parents .no-photo { display: grid; place-items: center; aspect-ratio: 1 / 1; border-radius: 50%; background: var(--petal); font-size: 2rem; }
+.parents figcaption { font-family: var(--sans); font-size: .9rem; font-weight: 700; color: var(--rose-dark); padding-top: 6px; }
 
 /* Swipeable photo carousel inside a card */
 .slides {
