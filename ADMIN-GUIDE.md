@@ -3,7 +3,7 @@
 **Sign in:** go to **https://app.pagescms.org**, type your email, and click the link it emails you. Then open **chumaly**.
 (Tip: bookmark it on your phone's home screen.)
 
-On the left you'll see: **⭐ Reviews**, **📷 Gallery Photos**, **🏡 Happy Families**, **🐶 Maltese Puppies**, **🐶 Yorkie Puppies**.
+On the left you'll see: **⭐ Reviews**, **📷 Gallery Photos**, **🏡 Happy Families**, **🐶 Maltese Puppies**, **🐶 Yorkie Puppies**, **🐾 Maltese Adults**, **🐾 Yorkie Adults**.
 
 ## Add a review
 1. Tap **⭐ Reviews**.
@@ -23,6 +23,24 @@ Tap the **trash can** next to it, then tap **Save**.
 
 ## Delete a picture
 Tap the **trash can** next to it, then tap **Save**.
+
+## Delete a puppy (or adult dog)
+1. Tap **🐶 Maltese Puppies** or **🐶 Yorkie Puppies** (or **🐾 Maltese Adults** / **🐾 Yorkie Adults**).
+2. Tap the **trash can** next to the puppy.
+3. Tap **Save**.
+
+## Add a puppy with Mom's and Dad's pictures
+1. Tap **🐶 Maltese Puppies** or **🐶 Yorkie Puppies**.
+2. Scroll to the bottom and tap **Add an entry**.
+3. Type the puppy's name and description, and upload the puppy's photos.
+4. Type **Mom's name** and **Dad's name**.
+5. Tap **Mom's photo** and **Dad's photo**. Open the **parents** folder to pick a parent who is already there, or upload a new picture.
+6. Tap **Save**. The puppy's card shows "Meet the Parents" with both pictures.
+
+## Add an adult dog for sale
+1. Tap **🐾 Maltese Adults** or **🐾 Yorkie Adults**.
+2. Tap **Add an entry**, type the dog's name and description, and upload photos.
+3. Tap **Save**.
 
 ## Change the order
 Press and drag the **⋮⋮ handle** on an item up or down. The top one shows first on the website.

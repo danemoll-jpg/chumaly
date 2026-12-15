@@ -41,7 +41,9 @@ const MENU = [
 // Links shown across the top of the header on computers (phones use the photo menu).
 const TOP_LINKS = [
   ["maltese-puppies.html", "Maltese Puppies"],
+  ["maltese-adults.html", "Maltese Adults"],
   ["yorkie-puppies.html", "Yorkie Puppies"],
+  ["yorkie-adults.html", "Yorkie Adults"],
   ["gallery.html", "Gallery"],
   ["about-us.html", "About Us"],
   ["contact-form.html", "Contact Form"],
@@ -270,8 +272,17 @@ function photoGrid(d, group, fallbackAlt) {
 const RENDERERS = {
   gallery: (d, el) => photoGrid(d, "gallery", "Chumaly puppy"),
   sold: (d, el) => photoGrid(d, "sold", "Chumaly puppy with new owner"),
-  puppies: (d, el) => (d.puppies || []).map(p => {
+  // Puppy cards and adult-dog cards look the same. Puppies can also show Mom and Dad.
+  puppies: (d, el) => (d.puppies || d.dogs || []).map(p => {
     const id = String(p.name).toLowerCase().replace(/[^a-z0-9]+/g, "-");
+    const parent = (role, name, photo) => {
+      name = (name || "").trim();
+      if (!name && !photo) return "";
+      const label = `${role}${name ? `: ${esc(name)}` : ""}`;
+      const pic = photo ? `<a href="${esc(photo)}" data-lightbox="${esc(id)}-parents" data-caption="${esc(role)}${name ? `: ${esc(name)}` : ""}">${photoImg(photo, `${role}${name ? ", " + name : ""}`, 300, 300)}</a>` : `<span class="no-photo" aria-hidden="true">🐾</span>`;
+      return `<figure>${pic}<figcaption>${label}</figcaption></figure>`;
+    };
+    const parents = parent("Mom", p.mom_name, p.mom_photo) + parent("Dad", p.dad_name, p.dad_photo);
     const slides = (p.photos || []).map(src =>
       `<a href="${esc(src)}" data-lightbox="${esc(id)}" data-caption="${esc(p.name)}">${photoImg(src, p.name, 600, 510)}</a>`).join("");
     const q = `contact-form.html?puppy=${encodeURIComponent(p.name)}&amp;breed=${el.dataset.breed || ""}`;
@@ -281,6 +292,7 @@ const RENDERERS = {
     <h3>${esc(p.name)}</h3>
     ${p.badge ? `<div class="badge-wrap"><span class="badge">${esc(p.badge)}</span></div>` : ""}
     <p>${esc(p.description)}</p>
+    ${parents ? `<div class="parents"><h4>Meet the Parents</h4><div class="parents-row">${parents}</div></div>` : ""}
     <div class="btn-row"><a class="btn" href="${q}">Ask about ${esc(p.name)}</a></div>
   </div>
 </article>`;

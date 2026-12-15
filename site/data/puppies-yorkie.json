@@ -7,7 +7,11 @@
       "photos": [
         "images/brandy-1-112026.jpg",
         "images/brandy-2-112026.jpg"
-      ]
+      ],
+      "mom_name": "Black Velvet",
+      "mom_photo": "",
+      "dad_name": "Capri",
+      "dad_photo": "images/parents/capri.jpg"
     },
     {
       "name": "Brady",
@@ -16,7 +20,11 @@
       "photos": [
         "images/brady-1-112026.jpg",
         "images/brady-2-112026.jpg"
-      ]
+      ],
+      "mom_name": "Black Velvet",
+      "mom_photo": "",
+      "dad_name": "Capri",
+      "dad_photo": "images/parents/capri.jpg"
     },
     {
       "name": "Bowie",
@@ -24,7 +32,11 @@
       "description": "Meet Bowie! This adorable Yorkie baby was born September 7th, 2026. Bowie's mom is Black Velvet and dad is Capri, and Bowie is a littermate of Brandy and Brady. With a darling Baby Doll Face, bright eyes, and a soft black and tan coat, Bowie is pure sweetness and ready for a loving forever home.",
       "photos": [
         "images/bowie-1-112026.jpg"
-      ]
+      ],
+      "mom_name": "Black Velvet",
+      "mom_photo": "",
+      "dad_name": "Capri",
+      "dad_photo": "images/parents/capri.jpg"
     }
   ]
 }
