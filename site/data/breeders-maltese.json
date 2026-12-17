@@ -1,0 +1,168 @@
+{
+  "girls": [
+    {
+      "name": "Natasha",
+      "description": "Hi, I'm Sweet Natasha! 🐾\n\nI'm one of the beautiful Chumaly mamas and the proud mom of many precious puppies. I'm known for my big, expressive eyes that melt everyone's heart and my gentle, loving personality. I love cuddling with my family, soaking up attention, and making new friends wherever I go.\n\nMy sweet nature, beautiful features, and affectionate temperament are qualities I'm proud to pass on to my puppies. I hope each of my little ones brings as much love and happiness to their forever families as I bring to mine!",
+      "photos": [
+        "images/parents/natasha.jpg",
+        "images/parents/natasha-2.jpg"
+      ]
+    },
+    {
+      "name": "Jandi",
+      "description": "Hi, I'm Jandi! 🐾\n\nI traveled all the way from Korea to join the Chumaly family! I'm admired for my stunning round eyes, full, plush coat, and classic Korean babydoll look. I'm a showstopper, always catching everyone's attention with my sweet expression and elegant appearance.\n\nAs one of the Chumaly mamas, I'm honored to pass on my beautiful Korean bloodlines, thick coat, and exceptional features to my puppies.",
+      "photos": [
+        "images/parents/jandi.jpg",
+        "images/parents/jandi-2.jpg",
+        "images/parents/jandi-3.jpg"
+      ]
+    },
+    {
+      "name": "Nicola",
+      "description": "Hi, I'm Nicola! 🐾\n\nI will be a future Chumaly mama! Right now, I'm only 7 months old and still growing. I'm a total lovebug who adores cuddles, giving kisses, and spending time with my favorite humans. I can't wait to grow up and become part of the Chumaly breeding program, but for now, I'm just enjoying being a happy, playful puppy!\n\nMy mom is Sweet Natasha, and my dad is Special Edition. I inherited their sweet personality and adorable looks, and I can't wait to see what the future holds!",
+      "photos": [
+        "images/parents/nicola.jpg"
+      ]
+    },
+    {
+      "name": "Jaida",
+      "description": "Hi, I'm Jaida!\n\nI just turned one year old and am a future Chumaly breeder. I have a sweet, playful personality and love being around people. Whether I'm playing with my toys or snuggling up for cuddles, I'm always happiest spending time with my family.",
+      "photos": [
+        "images/parents/jaida.jpg",
+        "images/parents/jaida-2.jpg"
+      ]
+    }
+  ],
+  "boys": [
+    {
+      "name": "Lucky",
+      "description": "Hi, I'm Lucky! 🐾\n\nI'm one of the handsome Chumaly dads, and I love making everyone smile! With my beautiful teddy bear face, soft silky coat, and bright, expressive eyes, I'm always ready for a cuddle or an adventure. I have a confident yet gentle personality, and I enjoy spending time with my family, playing, and soaking up all the love and attention I can get.\n\nBeing a Chumaly sire is something I'm proud of. I strive to pass on my sweet temperament, beautiful features, and loving personality to every puppy.",
+      "photos": [
+        "images/parents/lucky.jpg"
+      ]
+    },
+    {
+      "name": "Bon Bon",
+      "description": "Hi, I'm Bon Bon! 🐾\n\nI'm a proud dad of many beautiful babies. I have the classic babydoll face, large round eyes, and luxurious silky coat that Maltese are admired for around the world. I was imported from Korea to become part of the Chumaly family and my gentle expression and elegant appearance make me impossible to forget.",
+      "photos": [
+        "images/parents/bon-bon.jpg",
+        "images/parents/bon-bon-2.jpg",
+        "images/parents/bon-bon-3.jpg"
+      ]
+    },
+    {
+      "name": "Joey",
+      "description": "Hi, I'm Joey! 🐾\n\nI came all the way from Korea to join the Chumaly family! One of my favorite features is my gorgeous, flowing snow-white coat. It's soft, silky, and shines beautifully, giving me an elegant look that turns heads wherever I go. Along with my bright eyes and charming personality, I love being spoiled, cuddling with my family, and soaking up every bit of attention.\n\nAs one of the Chumaly dads, I'm proud to pass on my luxurious coat, beautiful Korean bloodlines, and gentle, affectionate temperament to my puppies.",
+      "photos": [
+        "images/parents/joey.jpg",
+        "images/parents/joey-2.jpg",
+        "images/parents/joey-3.jpg"
+      ]
+    },
+    {
+      "name": "Fabio",
+      "description": "Hi, I'm Fabio! 🐾\n\nI'm one of the sweetest boys in the Chumaly family! I have a gentle heart and a calm, loving personality that makes everyone feel right at home. I adore being cuddled, following my favorite people around, and giving the sweetest little puppy kisses. Nothing makes me happier than spending time with the people I love.\n\nMy kind temperament is one of my favorite qualities, and I'm proud to pass it on to my puppies. I hope each of my little ones inherits my loving heart, gentle nature, and affectionate personality so they can become cherished companions for their forever families.",
+      "photos": [
+        "images/parents/fabio.jpg",
+        "images/parents/fabio-2.jpg"
+      ]
+    }
+  ],
+  "retired_girls": [
+    {
+      "photo": "images/parents/tessy.jpg",
+      "caption": "Tessy"
+    },
+    {
+      "photo": "images/parents/nari.jpg",
+      "caption": "Nari"
+    },
+    {
+      "photo": "images/parents/monet.jpg",
+      "caption": "Monet"
+    },
+    {
+      "photo": "images/parents/chanel-fav-1-110418-orig-orig.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "images/parents/hollics-pet-candy-022819-orig-orig.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "images/parents/kaleigh-fb-fav-062217-orig.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "images/parents/party-girl-of-whitefairy-020817-1-orig.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "images/parents/elena-baby-girl-fav-3-110517-orig-orig.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "images/parents/nari-fav-042921-orig-orig.jpg",
+      "caption": ""
+    }
+  ],
+  "retired_boys": [
+    {
+      "photo": "images/parents/bambi.jpg",
+      "caption": "Bambi"
+    },
+    {
+      "photo": "images/parents/bambi-2.jpg",
+      "caption": "Bambi"
+    },
+    {
+      "photo": "images/parents/chumaly-new-edition.jpg",
+      "caption": "Chumaly New Edition"
+    },
+    {
+      "photo": "images/parents/prince-george-031322-orig-1.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "images/parents/prince-george.jpg",
+      "caption": "Prince George"
+    },
+    {
+      "photo": "images/parents/korey.jpg",
+      "caption": "Korey"
+    },
+    {
+      "photo": "images/parents/joey-111325-orig-1.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "images/parents/joey-1-112825-orig-1.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "images/parents/special-011626-fav-orig-1.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "images/parents/bom-bom-adv-orig-1.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "images/parents/bom-bom.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "images/parents/georgie-fav-1-closepup-adv-030119-1.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "images/parents/lover-boy-1-fav-032619-1.jpg",
+      "caption": ""
+    },
+    {
+      "photo": "images/parents/georgie-fav-2-030119-orig-1.jpg",
+      "caption": ""
+    }
+  ],
+  "for_sale": []
+}

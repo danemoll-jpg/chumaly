@@ -19,13 +19,11 @@ const CONTACT = {
 const MENU = [
   { group: "Maltese", items: [
     { href: "maltese-puppies.html", label: "Maltese Puppies", img: "thumbs/editor/photoroom-20260722-202757.jpg" },
-    { href: "maltese-adults.html",  label: "Maltese Adults",  img: "thumbs/2203ae65-6c1e-4788-a1b1-525b2e380730.jpg" },
-    { href: "our-breeders.html",    label: "Maltese Parents", img: "thumbs/73e39e27-f662-4e5d-9cff-03e3d9e9cc9b.jpg" },
+    { href: "our-breeders.html",    label: "Maltese Adults",  img: "thumbs/73e39e27-f662-4e5d-9cff-03e3d9e9cc9b.jpg" },
   ]},
   { group: "Yorkies", items: [
     { href: "yorkie-puppies.html",  label: "Yorkie Puppies",  img: "thumbs/50571611-10218230301730675-4624571581740351488-n.jpg" },
-    { href: "yorkie-adults.html",   label: "Yorkie Adults",   img: "thumbs/published/471463675-10235540531755607-6397753610116016302-n.jpg" },
-    { href: "our-breeders1.html",   label: "Yorkie Parents",  img: "thumbs/capri-1.jpg" },
+    { href: "our-breeders1.html",   label: "Yorkie Adults",   img: "thumbs/capri-1.jpg" },
   ]},
   { group: "Photos & More", items: [
     { href: "index.html",            label: "Home",             img: "thumbs/jiin-baby-boy-tes-yea-081419.jpg" },
@@ -41,9 +39,9 @@ const MENU = [
 // Links shown across the top of the header on computers (phones use the photo menu).
 const TOP_LINKS = [
   ["maltese-puppies.html", "Maltese Puppies"],
-  ["maltese-adults.html", "Maltese Adults"],
+  ["our-breeders.html", "Maltese Adults"],
   ["yorkie-puppies.html", "Yorkie Puppies"],
-  ["yorkie-adults.html", "Yorkie Adults"],
+  ["our-breeders1.html", "Yorkie Adults"],
   ["gallery.html", "Gallery"],
   ["about-us.html", "About Us"],
   ["contact-form.html", "Contact Form"],
@@ -261,7 +259,7 @@ function photoImg(path, alt, w, h) {
 
 // A photo is either a plain path or { photo, caption }.
 function photoGrid(d, group, fallbackAlt) {
-  return (d.photos || []).map(item => {
+  return (d.photos || d.items || []).map(item => {
     const p = typeof item === "string" ? { photo: item } : item;
     if (!p.photo) return "";
     const cap = (p.caption || "").trim();
@@ -270,11 +268,15 @@ function photoGrid(d, group, fallbackAlt) {
 }
 
 const RENDERERS = {
-  gallery: (d, el) => photoGrid(d, "gallery", "Chumaly puppy"),
+  gallery: (d, el) => photoGrid(d, el.dataset.group || "gallery", el.dataset.alt || "Chumaly puppy"),
   sold: (d, el) => photoGrid(d, "sold", "Chumaly puppy with new owner"),
   // Puppy cards and adult-dog cards look the same. Puppies can also show Mom and Dad.
-  puppies: (d, el) => (d.puppies || d.dogs || []).map(p => {
-    const id = String(p.name).toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  // Breeder cards (data-ask="no") have no "Ask about" button and may have no name.
+  puppies: (d, el) => (d.puppies || d.dogs || d.items || []).map((p, n) => {
+    const id = String(p.name || `${el.dataset.key || "dog"}-${n + 1}`).toLowerCase().replace(/[^a-z0-9]+/g, "-");
+    const name = (p.name || "").trim();
+    const ask = el.dataset.ask !== "no" && name;
+    const paras = String(p.description || "").split(/\n\s*\n/).map(t => t.trim()).filter(Boolean);
     const parent = (role, name, photo) => {
       name = (name || "").trim();
       if (!name && !photo) return "";
@@ -284,16 +286,16 @@ const RENDERERS = {
     };
     const parents = parent("Mom", p.mom_name, p.mom_photo) + parent("Dad", p.dad_name, p.dad_photo);
     const slides = (p.photos || []).map(src =>
-      `<a href="${esc(src)}" data-lightbox="${esc(id)}" data-caption="${esc(p.name)}">${photoImg(src, p.name, 600, 510)}</a>`).join("");
-    const q = `contact-form.html?puppy=${encodeURIComponent(p.name)}&amp;breed=${el.dataset.breed || ""}`;
+      `<a href="${esc(src)}" data-lightbox="${esc(id)}" data-caption="${esc(name)}">${photoImg(src, name || "Chumaly dog", 600, 510)}</a>`).join("");
+    const q = `contact-form.html?puppy=${encodeURIComponent(name)}&amp;breed=${el.dataset.breed || ""}`;
     return `<article class="card" id="${esc(id)}">
   ${slides ? `<div class="slides">${slides}</div>` : ""}
   <div class="card-body">
-    <h3>${esc(p.name)}</h3>
+    ${name ? `<h3>${esc(name)}</h3>` : ""}
     ${p.badge ? `<div class="badge-wrap"><span class="badge">${esc(p.badge)}</span></div>` : ""}
-    <p>${esc(p.description)}</p>
+    ${paras.map(t => `<p>${esc(t)}</p>`).join("")}
     ${parents ? `<div class="parents"><h4>Meet the Parents</h4><div class="parents-row">${parents}</div></div>` : ""}
-    <div class="btn-row"><a class="btn" href="${q}">Ask about ${esc(p.name)}</a></div>
+    ${ask ? `<div class="btn-row"><a class="btn" href="${q}">Ask about ${esc(name)}</a></div>` : ""}
   </div>
 </article>`;
   }).join(""),
@@ -301,14 +303,21 @@ const RENDERERS = {
     `<blockquote class="review"><p>${esc(r.text)}</p><footer>&mdash; ${esc(r.name)}${r.date ? `, <span>${esc(new Date(r.date + "T12:00:00").toLocaleDateString("en-US", { month: "long", year: "numeric" }))}</span>` : ""}</footer></blockquote>`).join(""),
 };
 
+// data-key picks one list out of a file that holds several (e.g. a breeders file's "girls").
+// A section marked data-show-when-filled stays hidden unless its list has something in it.
 async function renderContent() {
+  const files = {};
+  const load = src => files[src] ??= fetch(`data/${src}.json`, { cache: "no-cache" })
+    .then(res => { if (!res.ok) throw new Error(res.status); return res.json(); });
   const jobs = [...document.querySelectorAll("[data-content]")].map(async el => {
     const kind = el.dataset.content;
     const src = el.dataset.src || kind;
     try {
-      const res = await fetch(`data/${src}.json`, { cache: "no-cache" });
-      if (!res.ok) throw new Error(res.status);
-      el.innerHTML = RENDERERS[kind](await res.json(), el);
+      const raw = await load(src);
+      const data = el.dataset.key ? { items: raw[el.dataset.key] || [] } : raw;
+      el.innerHTML = RENDERERS[kind](data, el);
+      if (el.innerHTML.trim())
+        for (let w = el.closest("[data-show-when-filled]"); w; w = w.parentElement.closest("[data-show-when-filled]")) w.hidden = false;
     } catch (e) {
       console.warn("Could not load", src, e);
     }

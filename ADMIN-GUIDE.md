@@ -24,8 +24,8 @@ Tap the **trash can** next to it, then tap **Save**.
 ## Delete a picture
 Tap the **trash can** next to it, then tap **Save**.
 
-## Delete a puppy (or adult dog)
-1. Tap **🐶 Maltese Puppies** or **🐶 Yorkie Puppies** (or **🐾 Maltese Adults** / **🐾 Yorkie Adults**).
+## Delete a puppy
+1. Tap **🐶 Maltese Puppies** or **🐶 Yorkie Puppies**.
 2. Tap the **trash can** next to the puppy.
 3. Tap **Save**.
 
@@ -37,10 +37,11 @@ Tap the **trash can** next to it, then tap **Save**.
 5. Tap **Mom's photo** and **Dad's photo**. Open the **parents** folder to pick a parent who is already there, or upload a new picture.
 6. Tap **Save**. The puppy's card shows "Meet the Parents" with both pictures.
 
-## Add an adult dog for sale
-1. Tap **🐾 Maltese Adults** or **🐾 Yorkie Adults**.
-2. Tap **Add an entry**, type the dog's name and description, and upload photos.
-3. Tap **Save**.
+## Your breeders (🐾 Maltese Adults / 🐾 Yorkie Adults)
+These screens hold your Adults page: **My Breeding Girls**, **My Breeding Boys**, your retired girls and boys, and **Retired Adults for Sale**.
+- **Add a breeder:** in Breeding Girls or Breeding Boys, tap **Add an entry**, type the name and description, upload photos, then tap **Save**.
+- **Remove one:** tap its **trash can**, then tap **Save**.
+- **Retired Adults for Sale** stays hidden on the website until you add a dog to it. Those dogs get an "Ask about" button.
 
 ## Change the order
 Press and drag the **⋮⋮ handle** on an item up or down. The top one shows first on the website.
