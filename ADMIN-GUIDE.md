@@ -44,7 +44,9 @@ These screens hold your Adults page: **My Breeding Girls**, **My Breeding Boys**
 - **Retired Adults for Sale** stays hidden on the website until you add a dog to it. Those dogs get an "Ask about" button.
 
 ## Change the order
-Press and drag the **⋮⋮ handle** on an item up or down. The top one shows first on the website.
+**Puppies and breeders:** open the dog and type a number in **Position**. 1 puts it first on the page, 3 makes it third, and a big number (like 99) puts it last. Leave it blank and the dog keeps its place. Tap **Save**.
+
+**Photos and reviews:** press and hold the **⋮⋮ handle** (six dots) next to an item and slide it up or down. The top one shows first on the website.
 The **top 3 reviews** also show on the home page. Tap **Save** when done.
 
 ## After you save

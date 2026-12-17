@@ -267,12 +267,30 @@ function photoGrid(d, group, fallbackAlt) {
   }).join("");
 }
 
+// Mom can type a Position number on a dog: 1 = first on the page, 3 = third, a number
+// past the end = last. Dogs left blank keep their editor order and fill the other spots.
+function byPosition(items) {
+  const slots = new Array(items.length).fill(null);
+  const numbered = items
+    .map((item, i) => ({ item, i, pos: Math.round(Number(item?.position)) }))
+    .filter(x => x.pos >= 1)
+    .sort((a, b) => a.pos - b.pos || a.i - b.i);
+  for (const { item, pos } of numbered) {
+    let at = Math.min(pos, slots.length) - 1;
+    while (at < slots.length && slots[at]) at++;          // taken: next spot down
+    if (at === slots.length) at = slots.lastIndexOf(null); // none below: last free spot
+    slots[at] = item;
+  }
+  const rest = items.filter(item => !numbered.some(x => x.item === item));
+  return slots.map(s => s ?? rest.shift());
+}
+
 const RENDERERS = {
   gallery: (d, el) => photoGrid(d, el.dataset.group || "gallery", el.dataset.alt || "Chumaly puppy"),
   sold: (d, el) => photoGrid(d, "sold", "Chumaly puppy with new owner"),
   // Puppy cards and adult-dog cards look the same. Puppies can also show Mom and Dad.
   // Breeder cards (data-ask="no") have no "Ask about" button and may have no name.
-  puppies: (d, el) => (d.puppies || d.dogs || d.items || []).map((p, n) => {
+  puppies: (d, el) => byPosition(d.puppies || d.dogs || d.items || []).map((p, n) => {
     const id = String(p.name || `${el.dataset.key || "dog"}-${n + 1}`).toLowerCase().replace(/[^a-z0-9]+/g, "-");
     const name = (p.name || "").trim();
     const ask = el.dataset.ask !== "no" && name;
