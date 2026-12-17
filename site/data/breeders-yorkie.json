@@ -1,0 +1,45 @@
+{
+  "girls": [
+    {
+      "name": "",
+      "description": "",
+      "photos": [
+        "images/parents/download.jpg"
+      ]
+    }
+  ],
+  "boys": [],
+  "retired_girls": [
+    {
+      "photo": "images/parents/princess.jpg",
+      "caption": "Princess (from Poland)"
+    },
+    {
+      "photo": "images/parents/polly.jpg",
+      "caption": "Polly"
+    }
+  ],
+  "retired_boys": [
+    {
+      "photo": "images/parents/capri.jpg",
+      "caption": "Capri"
+    },
+    {
+      "photo": "images/parents/blackjack.jpg",
+      "caption": "Blackjack"
+    },
+    {
+      "photo": "images/parents/capri-2.jpg",
+      "caption": "Capri"
+    },
+    {
+      "photo": "images/parents/ca-ca.jpg",
+      "caption": "Ca Ca (International Import)"
+    },
+    {
+      "photo": "images/parents/rodi.jpg",
+      "caption": "Rodi"
+    }
+  ],
+  "for_sale": []
+}

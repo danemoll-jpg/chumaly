@@ -96,36 +96,101 @@ content:
           - { name: dad_name, label: "Dad's name", type: string }
           - { name: dad_photo, label: "Dad's photo (look in the parents folder)", type: image }
 
-  - name: adults-maltese
+
+  - name: breeders-maltese
     label: 🐾 Maltese Adults
     type: file
-    path: site/data/adults-maltese.json
+    path: site/data/breeders-maltese.json
     format: json
     fields:
-      - name: dogs
-        label: Adult dogs for sale
-        description: "Add a dog with the button at the bottom. Delete one with its trash can. Drag the ⋮⋮ handle to change the order. Press Save when done."
+      - name: girls
+        label: My Breeding Girls
+        description: "Add a girl with the button at the bottom of this list. Delete one with its trash can. Drag the ⋮⋮ handle to change the order."
+        type: object
+        list: true
+        fields:
+          - { name: name, label: "Dog's name", type: string }
+          - { name: description, label: Description, type: text }
+          - { name: photos, label: Photos (first one is shown first), type: image, list: true }
+      - name: boys
+        label: My Breeding Boys
+        description: "Add a boy with the button at the bottom of this list. Delete one with its trash can. Drag the ⋮⋮ handle to change the order."
+        type: object
+        list: true
+        fields:
+          - { name: name, label: "Dog's name", type: string }
+          - { name: description, label: Description, type: text }
+          - { name: photos, label: Photos (first one is shown first), type: image, list: true }
+      - name: retired_girls
+        label: My Retired Breeding Girls (photos)
+        type: object
+        list: true
+        fields:
+          - { name: photo, label: Photo, type: image, required: true }
+          - { name: caption, label: Name (optional), type: string }
+      - name: retired_boys
+        label: My Retired Breeding Boys (photos)
+        type: object
+        list: true
+        fields:
+          - { name: photo, label: Photo, type: image, required: true }
+          - { name: caption, label: Name (optional), type: string }
+      - name: for_sale
+        label: Retired Adults for Sale
+        description: "This list only shows on the website when it has a dog in it. Each dog gets an Ask about button."
         type: object
         list: true
         fields:
           - { name: name, label: "Dog's name", type: string, required: true }
-          - { name: badge, label: "Badge (optional, e.g. Retired Breeder)", type: string }
+          - { name: badge, label: "Badge (optional)", type: string }
           - { name: description, label: Description, type: text }
           - { name: photos, label: Photos (first one is shown first), type: image, list: true }
 
-  - name: adults-yorkie
+  - name: breeders-yorkie
     label: 🐾 Yorkie Adults
     type: file
-    path: site/data/adults-yorkie.json
+    path: site/data/breeders-yorkie.json
     format: json
     fields:
-      - name: dogs
-        label: Adult dogs for sale
-        description: "Add a dog with the button at the bottom. Delete one with its trash can. Drag the ⋮⋮ handle to change the order. Press Save when done."
+      - name: girls
+        label: My Breeding Girls
+        description: "Add a girl with the button at the bottom of this list. Delete one with its trash can. Drag the ⋮⋮ handle to change the order."
+        type: object
+        list: true
+        fields:
+          - { name: name, label: "Dog's name", type: string }
+          - { name: description, label: Description, type: text }
+          - { name: photos, label: Photos (first one is shown first), type: image, list: true }
+      - name: boys
+        label: My Breeding Boys
+        description: "Add a boy with the button at the bottom of this list. Delete one with its trash can. Drag the ⋮⋮ handle to change the order."
+        type: object
+        list: true
+        fields:
+          - { name: name, label: "Dog's name", type: string }
+          - { name: description, label: Description, type: text }
+          - { name: photos, label: Photos (first one is shown first), type: image, list: true }
+      - name: retired_girls
+        label: My Retired Breeding Girls (photos)
+        type: object
+        list: true
+        fields:
+          - { name: photo, label: Photo, type: image, required: true }
+          - { name: caption, label: Name (optional), type: string }
+      - name: retired_boys
+        label: My Retired Breeding Boys (photos)
+        type: object
+        list: true
+        fields:
+          - { name: photo, label: Photo, type: image, required: true }
+          - { name: caption, label: Name (optional), type: string }
+      - name: for_sale
+        label: Retired Adults for Sale
+        description: "This list only shows on the website when it has a dog in it. Each dog gets an Ask about button."
         type: object
         list: true
         fields:
           - { name: name, label: "Dog's name", type: string, required: true }
-          - { name: badge, label: "Badge (optional, e.g. Retired Breeder)", type: string }
+          - { name: badge, label: "Badge (optional)", type: string }
           - { name: description, label: Description, type: text }
           - { name: photos, label: Photos (first one is shown first), type: image, list: true }

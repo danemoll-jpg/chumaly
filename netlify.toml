@@ -2,3 +2,16 @@
 [build]
   publish = "site"
   command = ""
+
+# The old "Adults for Sale" pages now live on the breeders pages.
+[[redirects]]
+  from = "/maltese-adults.html"
+  to = "/our-breeders.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/yorkie-adults.html"
+  to = "/our-breeders1.html"
+  status = 301
+  force = true
