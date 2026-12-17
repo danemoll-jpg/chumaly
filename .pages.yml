@@ -62,11 +62,12 @@ content:
     fields:
       - name: puppies
         label: Puppies
-        description: "Delete a puppy with its trash can. Add a puppy with the button at the bottom. Drag the ⋮⋮ handle to change the order. Press Save when done."
+        description: "Delete a puppy with its trash can. Add a puppy with the button at the bottom. To change the order, type a number in Position (1 = first on the page). Press Save when done."
         type: object
         list: true
         fields:
           - { name: name, label: Puppy's name, type: string, required: true }
+          - { name: position, label: "Position on the page (optional: 1 = first)", type: number, options: { min: 1 } }
           - { name: badge, label: Badge (optional, e.g. Potty Tray Trained), type: string }
           - { name: description, label: Description, type: text }
           - { name: photos, label: Photos (first one is shown first), type: image, list: true }
@@ -83,11 +84,12 @@ content:
     fields:
       - name: puppies
         label: Puppies
-        description: "Delete a puppy with its trash can. Add a puppy with the button at the bottom. Drag the ⋮⋮ handle to change the order. Press Save when done."
+        description: "Delete a puppy with its trash can. Add a puppy with the button at the bottom. To change the order, type a number in Position (1 = first on the page). Press Save when done."
         type: object
         list: true
         fields:
           - { name: name, label: Puppy's name, type: string, required: true }
+          - { name: position, label: "Position on the page (optional: 1 = first)", type: number, options: { min: 1 } }
           - { name: badge, label: Badge (optional, e.g. Potty Tray Trained), type: string }
           - { name: description, label: Description, type: text }
           - { name: photos, label: Photos (first one is shown first), type: image, list: true }
@@ -105,20 +107,22 @@ content:
     fields:
       - name: girls
         label: My Breeding Girls
-        description: "Add a girl with the button at the bottom of this list. Delete one with its trash can. Drag the ⋮⋮ handle to change the order."
+        description: "Add a girl with the button at the bottom of this list. Delete one with its trash can. To change the order, type a number in Position (1 = first on the page)."
         type: object
         list: true
         fields:
           - { name: name, label: "Dog's name", type: string }
+          - { name: position, label: "Position on the page (optional: 1 = first)", type: number, options: { min: 1 } }
           - { name: description, label: Description, type: text }
           - { name: photos, label: Photos (first one is shown first), type: image, list: true }
       - name: boys
         label: My Breeding Boys
-        description: "Add a boy with the button at the bottom of this list. Delete one with its trash can. Drag the ⋮⋮ handle to change the order."
+        description: "Add a boy with the button at the bottom of this list. Delete one with its trash can. To change the order, type a number in Position (1 = first on the page)."
         type: object
         list: true
         fields:
           - { name: name, label: "Dog's name", type: string }
+          - { name: position, label: "Position on the page (optional: 1 = first)", type: number, options: { min: 1 } }
           - { name: description, label: Description, type: text }
           - { name: photos, label: Photos (first one is shown first), type: image, list: true }
       - name: retired_girls
@@ -142,6 +146,7 @@ content:
         list: true
         fields:
           - { name: name, label: "Dog's name", type: string, required: true }
+          - { name: position, label: "Position on the page (optional: 1 = first)", type: number, options: { min: 1 } }
           - { name: badge, label: "Badge (optional)", type: string }
           - { name: description, label: Description, type: text }
           - { name: photos, label: Photos (first one is shown first), type: image, list: true }
@@ -154,20 +159,22 @@ content:
     fields:
       - name: girls
         label: My Breeding Girls
-        description: "Add a girl with the button at the bottom of this list. Delete one with its trash can. Drag the ⋮⋮ handle to change the order."
+        description: "Add a girl with the button at the bottom of this list. Delete one with its trash can. To change the order, type a number in Position (1 = first on the page)."
         type: object
         list: true
         fields:
           - { name: name, label: "Dog's name", type: string }
+          - { name: position, label: "Position on the page (optional: 1 = first)", type: number, options: { min: 1 } }
           - { name: description, label: Description, type: text }
           - { name: photos, label: Photos (first one is shown first), type: image, list: true }
       - name: boys
         label: My Breeding Boys
-        description: "Add a boy with the button at the bottom of this list. Delete one with its trash can. Drag the ⋮⋮ handle to change the order."
+        description: "Add a boy with the button at the bottom of this list. Delete one with its trash can. To change the order, type a number in Position (1 = first on the page)."
         type: object
         list: true
         fields:
           - { name: name, label: "Dog's name", type: string }
+          - { name: position, label: "Position on the page (optional: 1 = first)", type: number, options: { min: 1 } }
           - { name: description, label: Description, type: text }
           - { name: photos, label: Photos (first one is shown first), type: image, list: true }
       - name: retired_girls
@@ -191,6 +198,7 @@ content:
         list: true
         fields:
           - { name: name, label: "Dog's name", type: string, required: true }
+          - { name: position, label: "Position on the page (optional: 1 = first)", type: number, options: { min: 1 } }
           - { name: badge, label: "Badge (optional)", type: string }
           - { name: description, label: Description, type: text }
           - { name: photos, label: Photos (first one is shown first), type: image, list: true }
