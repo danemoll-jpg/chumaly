@@ -39,46 +39,53 @@
         "images/LACEY FAVORITE.jpg",
         "images/LACEY.jpg",
         "images/LACEY-1.jpg"
-      ]
+      ],
+      "description": "Hi, I'm Lacey! 🐾\n\nThey call me Chumaly's Chantilly Lace Baby Girl! I have a soft, snow-white coat, big dark eyes, and a sweet little face that looks perfect in pink bows. I adore cuddles and being pampered, and I'm proud to be one of the Chumaly girls."
     },
     {
       "name": "Monet",
       "photos": [
         "images/MONET.JPG",
         "images/MONET-2022.jpg"
-      ]
+      ],
+      "description": "Hi, I'm Monet! 🐾\n\nI'm a true Chumaly girl with a long, silky white coat and the sweetest baby doll expression. I'm calm, gentle, and affectionate, and nothing makes me happier than a cozy lap and a little extra attention. I'm proud to share my beautiful looks and loving nature with my puppies."
     },
     {
       "name": "Yumi",
       "photos": [
         "images/YUNA puppy.jpg"
-      ]
+      ],
+      "description": "Hi, I'm Yumi! 🐾\n\nI'm one of the Chumaly girls, with a fluffy white coat, round dark eyes, and a tiny topknot bow. I'm sweet, curious, and always happy to snuggle with my family. I'm so proud to be part of the Chumaly family!"
     },
     {
       "name": "Natalie",
       "photos": [
         "images/NATALIE-6-070225 - Copy.jpg",
         "images/NATALIE-1-092324.jpg"
-      ]
+      ],
+      "description": "Hi, I'm Natalie! 🐾\n\nI was born right here at Chumaly in the summer of 2024, and I've grown into a beautiful girl with a fluffy white coat and a sweet button-nosed face. I love my bows, my soft blankets, and curling up with my family. I'm proud to be one of the Chumaly girls."
     },
     {
       "name": "Amelia",
       "photos": [
         "images/AMELIA FAV.jpg"
-      ]
+      ],
+      "description": "Hi, I'm Amelia! 🐾\n\nI have a classic baby doll face, big dark eyes, and a soft white coat that's perfect for cuddling. I'm gentle and sweet, and I love being close to my family. I'm so happy to be one of the Chumaly girls."
     },
     {
       "name": "Gabriella",
       "photos": [
         "images/GABRIELLA-1 FAV.jpg"
-      ]
+      ],
+      "description": "Hi, I'm Gabriella! 🐾\n\nI'm one of the Chumaly mamas, and my sweetheart Casanova and I are the proud parents of Ginny and Gabby. I have a full, fluffy white coat, round dark eyes, and a gentle, loving personality. I'm proud to pass my beauty and sweet nature on to my puppies."
     },
     {
       "name": "Cotton Candy",
       "photos": [
         "images/COTTON CANDY-112324.jpg",
         "images/COTTON CANDY-1-110424.jpg"
-      ]
+      ],
+      "description": "Hi, I'm Cotton Candy! 🐾\n\nI was born here at Chumaly on August 6, 2024. My mom is Candy Kisses and my dad is Bom Bom. I'm a tiny, fluffy sweetheart with a cotton-soft coat and the cutest little face. I love to play, cuddle, and be the center of attention!"
     }
   ],
   "boys": [
@@ -117,19 +124,22 @@
         "images/SPECIAL-011626 FAV 1.jpg",
         "images/SPECIAL EDITION-2-072121.JPG",
         "images/SPECIAL-3.jpg"
-      ]
+      ],
+      "description": "Hi, I'm Special Edition! 🐾\n\nMy friends just call me Special. I'm one of the Chumaly dads and the proud father of Nicola. I have a long, silky white coat, a sweet baby doll face, and a calm, loving personality. I'm proud to pass my good looks and gentle heart on to my puppies."
     },
     {
       "name": "Casanova",
       "photos": [
         "images/567D3471-FD06-4E73-8519-74513F0F9D9A-L0-001.PNG"
-      ]
+      ],
+      "description": "Hi, I'm Casanova! 🐾\n\nI'm one of the handsome Chumaly dads, and true to my name, I'm a charmer! My sweetheart Gabriella and I are the proud parents of Ginny and Gabby. I have a beautiful white coat and a sweet, gentle face, and I love cuddles and attention."
     },
     {
       "name": "Bambi",
       "photos": [
         "images/bambi fav-5-101520.jpg"
-      ]
+      ],
+      "description": "Hi, I'm Bambi! 🐾\n\nI'm Bambi of Snowcounty, and I'm one of the Chumaly dads. I have a long, flowing snow-white coat and big dark eyes. I'm gentle and affectionate, and I love nothing more than relaxing with my family. I'm proud to pass my beautiful coat and sweet temperament on to my puppies."
     }
   ]
 }
