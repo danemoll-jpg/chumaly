@@ -2,6 +2,13 @@
 [build]
   publish = "site"
   command = ""
+  # Every photo Mom uploads in Pages CMS is its own commit, and each one used to start a
+  # full publish (about 100 in one afternoon). Skip publishing when the only changes since
+  # the last build are in site/images: an uploaded photo isn't on any page until she saves
+  # a list, and that save publishes everything, photos included.
+  # (Exit 0 = skip. Always publishes when there's no earlier build to compare with, when the
+  # same commit is rebuilt, e.g. "Trigger deploy" in Netlify, or when git can't compare.)
+  ignore = '''[ -n "$CACHED_COMMIT_REF" ] && [ "$CACHED_COMMIT_REF" != "$COMMIT_REF" ] && git diff --quiet "$CACHED_COMMIT_REF" "$COMMIT_REF" -- . ':(exclude)site/images''''
 
 # The old "Adults for Sale" pages now live on the breeders pages.
 [[redirects]]
