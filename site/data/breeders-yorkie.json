@@ -6,40 +6,54 @@
       "photos": [
         "images/parents/download.jpg"
       ]
+    },
+    {
+      "name": "Princess",
+      "description": "Hi, I'm Princess! 🐾\n\nI came to the Chumaly family all the way from Poland.",
+      "photos": [
+        "images/parents/princess.jpg"
+      ]
+    },
+    {
+      "name": "Polly",
+      "description": "",
+      "photos": [
+        "images/parents/polly.jpg"
+      ]
     }
   ],
-  "boys": [],
-  "retired_girls": [
+  "boys": [
     {
-      "photo": "images/parents/princess.jpg",
-      "caption": "Princess (from Poland)"
+      "name": "Capri",
+      "description": "",
+      "photos": [
+        "images/parents/capri.jpg",
+        "images/parents/capri-2.jpg"
+      ]
     },
     {
-      "photo": "images/parents/polly.jpg",
-      "caption": "Polly"
+      "name": "Blackjack",
+      "description": "",
+      "photos": [
+        "images/parents/blackjack.jpg"
+      ]
+    },
+    {
+      "name": "Ca Ca",
+      "description": "Hi, I'm Ca Ca! 🐾\n\nI'm an international import and one of the Chumaly Yorkie dads.",
+      "photos": [
+        "images/parents/ca-ca.jpg"
+      ]
+    },
+    {
+      "name": "Rodi",
+      "description": "",
+      "photos": [
+        "images/parents/rodi.jpg"
+      ]
     }
   ],
-  "retired_boys": [
-    {
-      "photo": "images/parents/capri.jpg",
-      "caption": "Capri"
-    },
-    {
-      "photo": "images/parents/blackjack.jpg",
-      "caption": "Blackjack"
-    },
-    {
-      "photo": "images/parents/capri-2.jpg",
-      "caption": "Capri"
-    },
-    {
-      "photo": "images/parents/ca-ca.jpg",
-      "caption": "Ca Ca (International Import)"
-    },
-    {
-      "photo": "images/parents/rodi.jpg",
-      "caption": "Rodi"
-    }
-  ],
+  "retired_girls": [],
+  "retired_boys": [],
   "for_sale": []
 }
