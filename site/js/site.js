@@ -317,6 +317,13 @@ const RENDERERS = {
   </div>
 </article>`;
   }).join(""),
+  // The big photo at the top of a puppies page. With no top_photo set, the page's own photo stays.
+  hero: (d, el) => {
+    const path = (d.top_photo || "").trim();
+    if (!path) return el.innerHTML;
+    const tries = [`/.netlify/images?url=/${path}&w=1200`, path];
+    return `<a href="${esc(path)}" data-lightbox="hero"><img class="hero-img" src="${esc(tries[0])}" data-tries="${esc(JSON.stringify(tries.slice(1)))}" alt="${esc(el.dataset.alt || "")}" width="800" height="600" onerror="const t=JSON.parse(this.dataset.tries||'[]');if(t.length){this.src=t.shift();this.dataset.tries=JSON.stringify(t)}"></a>`;
+  },
   reviews: (d, el) => (d.reviews || []).slice(0, Number(el.dataset.limit) || undefined).map(r =>
     `<blockquote class="review"><p>${esc(r.text)}</p><footer>&mdash; ${esc(r.name)}${r.date ? `, <span>${esc(new Date(r.date + "T12:00:00").toLocaleDateString("en-US", { month: "long", year: "numeric" }))}</span>` : ""}</footer></blockquote>`).join(""),
 };
