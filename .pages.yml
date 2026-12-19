@@ -60,6 +60,7 @@ content:
     path: site/data/puppies-maltese.json
     format: json
     fields:
+      - { name: top_photo, label: "Big photo at the top of the page (leave empty to use the original one)", type: image }
       - name: puppies
         label: Puppies
         description: "Delete a puppy with its trash can. Add a puppy with the button at the bottom. To change the order, type a number in Position (1 = first on the page). Press Save when done."
@@ -82,6 +83,7 @@ content:
     path: site/data/puppies-yorkie.json
     format: json
     fields:
+      - { name: top_photo, label: "Big photo at the top of the page (leave empty to use the original one)", type: image }
       - name: puppies
         label: Puppies
         description: "Delete a puppy with its trash can. Add a puppy with the button at the bottom. To change the order, type a number in Position (1 = first on the page). Press Save when done."

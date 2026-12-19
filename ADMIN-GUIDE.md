@@ -37,6 +37,11 @@ Tap the **trash can** next to it, then tap **Save**.
 5. Tap **Mom's photo** and **Dad's photo**. Open the **parents** folder to pick a parent who is already there, or upload a new picture.
 6. Tap **Save**. The puppy's card shows "Meet the Parents" with both pictures.
 
+## Change the big photo at the top of a puppies page
+1. Open **🐶 Maltese Puppies** (or **🐶 Yorkie Puppies**).
+2. At the very top is **Big photo at the top of the page**. Click it and pick or upload the new picture.
+3. Press **Save**. To go back to the original photo, remove the picture and save.
+
 ## Your breeders (🐾 Maltese Adults / 🐾 Yorkie Adults)
 These screens hold your Adults page: **My Breeding Girls**, **My Breeding Boys**, your retired girls and boys, and **Retired Adults for Sale**.
 - **Add a breeder:** in Breeding Girls or Breeding Boys, tap **Add an entry**, type the name and description, upload photos, then tap **Save**.
