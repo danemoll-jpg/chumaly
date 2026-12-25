@@ -2,21 +2,6 @@
   "top_photo": "images/lacey-babies-121826.jpg",
   "puppies": [
     {
-      "name": "Joleen",
-      "badge": "",
-      "description": "Meet Joleen! This sweet baby girl is 5 months old, born June 28th, 2026. Her mom is Jandy of Snowcounty and her dad is Joey of Snowcounty. With her snow-white coat, big dark eyes, and darling little topknot, Joleen is pure sweetness and ready to bring endless love to her new family.",
-      "photos": [
-        "images/joleen-5-months-112026.jpg",
-        "images/763925829-10243720603332284-6166468172551927238-n.jpg",
-        "images/764711814-10243720603412286-3713577953740678821-n.jpg",
-        "images/763961735-10243720603732294-9092198681804895793-n.jpg"
-      ],
-      "mom_name": "Jandi",
-      "mom_photo": "images/parents/jandi.jpg",
-      "dad_name": "Joey",
-      "dad_photo": "images/parents/joey.jpg"
-    },
-    {
       "name": "Ginny",
       "badge": "Potty Tray Trained",
       "description": "Ginny was born on May 10th, 2026. She is a daughter of Casanova and Gabriella. Ginny's estimated adult weight will be around 4.5–5 pounds.",
@@ -40,20 +25,6 @@
       "mom_photo": "",
       "dad_name": "Casanova",
       "dad_photo": ""
-    },
-    {
-      "name": "Dasha",
-      "badge": "",
-      "description": "Meet Dasha! This beautiful baby girl is 6 months old, born May 14th, 2026. Her mom is Dream Girl and her dad is Bom Bom. Dasha is a loving girl who adores everyone she meets, and she is hoping to find the perfect family to spoil her!",
-      "photos": [
-        "images/dasha-6-months-112026.jpg",
-        "images/dasha-baby-girl-112026.jpg",
-        "images/ef1176d3-cb0a-4252-9475-e642242577b6.jpg"
-      ],
-      "mom_name": "Dream Girl",
-      "mom_photo": "",
-      "dad_name": "Bom Bom",
-      "dad_photo": "images/parents/bom-bom.jpg"
     }
   ]
 }
