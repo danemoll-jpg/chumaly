@@ -1,10 +1,18 @@
 {
   "girls": [
     {
-      "name": "",
+      "name": "Barbie",
       "description": "",
       "photos": [
-        "images/parents/download.jpg"
+        "images/parents/barbie-yorkie.jpg"
+      ]
+    },
+    {
+      "name": "Black Velvet",
+      "description": "",
+      "photos": [
+        "images/parents/download.jpg",
+        "images/parents/black-velvet.jpg"
       ]
     },
     {
