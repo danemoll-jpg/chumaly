@@ -1,6 +1,13 @@
 {
   "girls": [
     {
+      "name": "Barbie",
+      "description": "",
+      "photos": [
+        "images/parents/barbie-yorkie.jpg"
+      ]
+    },
+    {
       "name": "",
       "description": "",
       "photos": [
