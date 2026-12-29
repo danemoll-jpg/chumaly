@@ -32,11 +32,11 @@ content:
     fields:
       - name: photos
         label: Photos
-        description: "Add a photo with the button at the bottom. Drag the ⋮⋮ handle to change the order. Press Save when done."
+        description: "Add a photo with the button at the bottom. Drag the ⋮⋮ handle to change the order. Press Save when done. A row with no picture is skipped on the website."
         type: object
         list: true
         fields:
-          - { name: photo, label: Photo, type: image, required: true }
+          - { name: photo, label: Photo, type: image }
           - { name: caption, label: Caption (optional), type: string }
 
   - name: sold
@@ -47,11 +47,11 @@ content:
     fields:
       - name: photos
         label: Photos
-        description: "Add a photo with the button at the bottom. Drag the ⋮⋮ handle to change the order. Press Save when done."
+        description: "Add a photo with the button at the bottom. Drag the ⋮⋮ handle to change the order. Press Save when done. A row with no picture is skipped on the website."
         type: object
         list: true
         fields:
-          - { name: photo, label: Photo, type: image, required: true }
+          - { name: photo, label: Photo, type: image }
           - { name: caption, label: Caption (optional), type: string }
 
   - name: puppies-maltese
